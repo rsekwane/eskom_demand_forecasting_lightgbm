@@ -1,0 +1,38 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Run: train_lgbm.py",
+      "type": "python",
+      "request": "launch",
+      "program": "${workspaceFolder}/src/train_lgbm.py",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Run: data_prep.py",
+      "type": "python",
+      "request": "launch",
+      "program": "${workspaceFolder}/src/data_prep.py",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Run: evaluate.py",
+      "type": "python",
+      "request": "launch",
+      "program": "${workspaceFolder}/src/evaluate.py",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Streamlit Dashboard",
+      "type": "python",
+      "request": "launch",
+      "program": "-m",
+      "args": [
+        "streamlit",
+        "run",
+        "${workspaceFolder}/dashboards/streamlit_app.py"
+      ],
+      "console": "integratedTerminal"
+    }
+  ]
+}
